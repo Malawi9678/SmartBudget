@@ -32,7 +32,7 @@ private val DarkColorScheme = darkColorScheme(
     primary = BluePrimaryDark,
     onPrimary = BlueOnPrimaryDark,
     primaryContainer = BlueContainerDark,
-    onPrimaryContainer = BlueContainerDark,
+    onPrimaryContainer = BlueOnContainerDark,
     secondary = SlateSecondaryDark,
     onSecondary = SlateOnSecondaryDark,
     secondaryContainer = SlateContainerDark,
@@ -62,35 +62,3 @@ fun SmartBudgetTheme (
         content = content
     )
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
